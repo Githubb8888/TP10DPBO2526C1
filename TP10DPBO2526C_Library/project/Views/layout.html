@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}} · Libris</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">📚 Libris <span>Library Manager</span></div>
+    <nav>
+      <a class="{{active_books}}" href="index.php?entity=books">Books</a>
+      <a class="{{active_authors}}" href="index.php?entity=authors">Authors</a>
+      <a class="{{active_categories}}" href="index.php?entity=categories">Categories</a>
+      <a class="{{active_members}}" href="index.php?entity=members">Members</a>
+      <a class="{{active_loans}}" href="index.php?entity=loans">Loans</a>
+    </nav>
+  </header>
+  <main>
+    {{{flash}}}
+    {{{content}}}
+  </main>
+  <footer>PHP Native · MVVM · Pure HTML Views</footer>
+</body>
+</html>

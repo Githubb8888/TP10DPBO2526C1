@@ -1,0 +1,27 @@
+<div class="card form-card">
+  <h1>{{heading}}</h1>
+  <form method="post" action="{{action}}">
+    <label>Title
+      <input type="text" name="title" value="{{title}}" required >
+    </label>
+    <label>Author
+      <select name="author_id" required>
+        <option value="">-- choose --</option>
+        {{{author_options}}}
+      </select>
+    </label>
+    <label>Category
+      <select name="category_id" required>
+        <option value="">-- choose --</option>
+        {{{category_options}}}
+      </select>
+    </label>
+    <label>Published Year
+      <input type="number" name="published_year" value="{{published_year}}" required min="1000" max="2100">
+    </label>
+    <div class="form-actions">
+      <button class="btn" type="submit">Save</button>
+      <a class="btn ghost" href="index.php?entity=books">Cancel</a>
+    </div>
+  </form>
+</div>

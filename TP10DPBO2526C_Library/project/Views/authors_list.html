@@ -1,0 +1,28 @@
+<div class="page-head">
+  <div>
+    <h1>Authors</h1>
+    <p class="muted">{{count}} record(s)</p>
+  </div>
+  <a class="btn" href="index.php?entity=authors&action=create">+ Add Author</a>
+</div>
+
+<div class="card table-wrap">
+  <table>
+    <thead>
+      <tr><th>#</th><th>Name</th><th>Country</th><th class="right">Actions</th></tr>
+    </thead>
+    <tbody>
+      <!-- ROW_START -->
+      <tr>
+        <td>{{id}}</td><td>{{name}}</td><td>{{country}}</td>
+        <td class="actions">
+          <a class="btn small ghost" href="index.php?entity=authors&action=edit&id={{id}}">Edit</a>
+          <form method="post" action="index.php?entity=authors&action=delete&id={{id}}" onsubmit="return confirm('Delete this record?');">
+            <button class="btn small danger" type="submit">Delete</button>
+          </form>
+        </td>
+      </tr>
+      <!-- ROW_END -->
+    </tbody>
+  </table>
+</div>
