@@ -1,4 +1,6 @@
-# TP10DPBO2526C… – Libris (Library Management System)
+# TP10DPBO2526C1
+
+# TP10DPBO2526C1 – Libris (Library Management System)
 
 A simple web application built with **PHP Native** using the **MVVM (Model-View-ViewModel)** architecture. The Views are **pure HTML templates** (no `<?php ?>` tags) that use `{{placeholders}}`, which the ViewModel fills in through data binding.
 
