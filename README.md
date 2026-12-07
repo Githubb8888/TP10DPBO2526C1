@@ -1,4 +1,3 @@
-# TP10DPBO2526C1
 
 # TP10DPBO2526C1 – Libris (Library Management System)
 
