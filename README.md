@@ -1,6 +1,10 @@
 
 # TP10DPBO2526C1 – Libris (Library Management System)
 
+Tugas Praktikum 10 DPBO 2026
+
+Janji Saya Bozorov Huseyn (NIM: 2521812) mengerjakan Tugas Praktikum 10 dalam mata kuliah Desain dan Pemrograman Berorientasi Objek untuk keberkahannya maka saya tidak melakukan kecurangan seperti yang telah dispesifikasikan. Aamiin.
+
 A simple web application built with **PHP Native** using the **MVVM (Model-View-ViewModel)** architecture. The Views are **pure HTML templates** (no `<?php ?>` tags) that use `{{placeholders}}`, which the ViewModel fills in through data binding.
 
 This project is my submission for **Practicum Module 11 – MVVM** (Desain dan Pemrograman Berbasis Objek, Computer Science FPMIPA UPI).
